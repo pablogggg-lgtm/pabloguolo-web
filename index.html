@@ -1180,6 +1180,17 @@ footer { flex-direction: column; gap: 1rem; text-align: center; padding: 2rem; }
 
 .faq { padding: 5rem 2rem; }
 }
+  .nav-toggle { display: none; background: none; border: 1px solid rgba(248,245,239,0.3); color: var(--cream); font-size: 1.3rem; line-height: 1; padding: 0.4rem 0.7rem; cursor: pointer; }
+@media (max-width: 900px) {
+nav { gap: 0.8rem; padding: 1rem 1.2rem; }
+.nav-logo { margin-right: auto; }
+.nav-toggle { display: block; order: 3; }
+.nav-links.open { display: flex; flex-direction: column; gap: 0; position: absolute; top: 100%; left: 0; right: 0; background: var(--navy); padding: 0.5rem 1.2rem 1rem; max-height: 80vh; overflow-y: auto; }
+.nav-links.open a { display: block; padding: 0.8rem 0; }
+}
+@media (max-width: 420px) {
+.nav-cta { display: none; }
+}
   </style>
 </head>
 <body>
@@ -1191,14 +1202,14 @@ footer { flex-direction: column; gap: 1rem; text-align: center; padding: 2rem; }
 <li><a href="#nosotros">El Estudio</a></li>
 <li><a href="#areas">Áreas</a></li>
 <li><a href="#proceso">Proceso</a></li>
-<li><a href="consulta.html">¿Cuál es tu situación?</a></li>
 <li><a href="#sucesiones">Sucesiones</a></li>
 <li><a href="#divorcios">Divorcios</a></li>
 <li><a href="#alimentos">Alimentos</a></li>
 <li><a href="#exterior">Exterior</a></li>
 <li><a href="#contacto">Contacto</a></li>
 </ul>
-<a href="https://wa.me/5491134768472?text=Hola%20Dr.%20Guolo%2C%20quisiera%20consultar%20sobre%20mi%20caso." class="nav-cta" target="_blank" data-source="nav_header" onclick="trackWhatsAppClick(this.dataset.source); gtag('event', 'conversion', {'send_to': 'AW-11232301086/8xetCOi75-EYEJ6g_esp'});">Primera Consulta</a>
+<button type="button" class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">&#9776;</button>
+<a href="https://wa.me/5491134768472?text=Hola%20Dr.%20Guolo%2C%20quisiera%20consultar%20sobre%20mi%20caso." class="nav-cta" target="_blank" data-source="nav_header" onclick="trackWhatsAppClick(this.dataset.source);">Primera Consulta</a>
 </nav>
 
 <!-- HERO -->
@@ -1212,11 +1223,10 @@ Dr. Pablo<br>
 <p class="hero-subtitle">Abogado — T° 139 F° 215 CPACF · T° 55 F° 268 CASI</p>
 <p class="hero-desc">
 Defensa legal personalizada en Derecho de Familia, Sucesiones, Laboral y Civil.
-Sin estructuras de estudio grande — con usted desde la primera consulta
-hasta la resolución de su caso.
+Trato directo conmigo y un equipo detrás, desde la primera consulta hasta la resolución de tu caso.
 </p>
 <div class="hero-actions">
-<a href="https://wa.me/5491134768472?text=Hola%20Dr.%20Guolo%2C%20quisiera%20consultar%20sobre%20mi%20caso." data-source="areas" class="btn-primary" target="_blank" onclick="trackWhatsAppClick(this.dataset.source || 'unknown'); gtag('event', 'conversion', {'send_to': 'AW-11232301086/8xetCOi75-EYEJ6g_esp'});">
+<a href="https://wa.me/5491134768472?text=Hola%20Dr.%20Guolo%2C%20quisiera%20consultar%20sobre%20mi%20caso." data-source="areas" class="btn-primary" target="_blank" onclick="trackWhatsAppClick(this.dataset.source || 'unknown');">
 💬 Consultar por WhatsApp
 </a>
 <a href="#areas" class="btn-secondary">Ver mis servicios →</a>
@@ -1233,7 +1243,7 @@ Consultas presenciales y online · Respuesta en el día
 <div class="hero-card">
 <p class="card-quote">
 "Cada caso merece atención directa.
-Usted habla conmigo — no con un intermediario."
+Hablás conmigo, y detrás hay un equipo que acompaña tu caso."
 </p>
 <div class="card-stats">
 <div class="stat-item">
@@ -1262,7 +1272,7 @@ Usted habla conmigo — no con un intermediario."
 <section class="why" id="nosotros">
 <div class="why-left fade-up">
 <p class="section-eyebrow">El Estudio</p>
-<h2 class="section-title" style="color:var(--cream)">Una sola persona<br>responsable de<br><em>su caso</em></h2>
+<h2 class="section-title" style="color:var(--cream)">Una sola persona<br>responsable de<br><em>tu caso</em></h2>
 <p class="why-text">
 Soy abogado especializado en Derecho de Familia, Sucesiones y Laboral. Trabajo ante conflictos complejos que requieren análisis y soluciones en sede judicial como extrajudicial.
 </p>
@@ -1272,11 +1282,11 @@ Llevo más de una década resolviendo casos de divorcios con liquidación de bie
 </p>
 
 <p class="why-text" style="margin-top: 1.5rem; font-weight: 500;">
-Una sola persona responsable de tu caso. No somos un estudio grande donde tu expediente pasa por distintas manos. Cuando me contratas, tiene un abogado responsable desde la primera consulta hasta la resolución. Sabé exactamente a quién preguntarle, quién toma las decisiones, quién responde.
+Tu caso tiene un responsable, y soy yo. Hablás conmigo desde la primera consulta y las decisiones de estrategia las tomo yo.
 </p>
 
 <p class="why-text">
-Asesoramiento personalizado sin intermediarios. Trabajamos con contacto directo. Consultás urgente, las tiene. Algo que hay que hacer ahora, no espera. Tengo personal en mi equipo que maneja documentación y coordinación, pero todas las decisiones estratégicas las tomo yo.
+Pero no trabajo solo. Hay un equipo que se ocupa de la documentación y la coordinación, y eso me permite dedicarme a lo importante de tu caso. Si surge algo urgente, no espera.
 </p>
 </div>
 <div class="why-right">
@@ -1291,14 +1301,14 @@ Asesoramiento personalizado sin intermediarios. Trabajamos con contacto directo.
 <div class="why-icon">📞</div>
 <div class="why-content">
 <h4>Comunicación directa</h4>
-<p>Atención online y presencial. Respuesta en el día a consultas urgentes. Sin secretarias intermediarias.</p>
+<p>Atención online y presencial. Respuesta en el día a consultas urgentes. Trato directo conmigo, con el respaldo de un equipo.</p>
 </div>
 </div>
 <div class="why-item fade-up">
 <div class="why-icon">👨‍👩‍👧‍👦</div>
 <div class="why-content">
 <h4>Alimentos</h4>
-<p>Cobro de cuota alimentaria, cálculo de montos, embargo preventivo, y ejecución de sentencias. Recuperación efectiva de lo que te corresponde.</p>
+<p>Cobro de cuota alimentaria, cálculo de montos, embargo preventivo, y ejecución de sentencias. Medidas para reclamar lo que corresponde.</p>
 </div>
 </div>
 <div class="why-item fade-up">
@@ -1312,7 +1322,7 @@ Asesoramiento personalizado sin intermediarios. Trabajamos con contacto directo.
 <div class="why-icon">🗺️</div>
 <div class="why-content">
 <h4>Nuestra área de trabajo</h4>
-<p>Trabajamos en la Ciudad de Buenos Aires y toda la Provincia de Buenos Aires. Si su consulta es de otra provincia, lo orientamos y derivamos a un colega de confianza.</p>
+<p>Trabajamos en la Ciudad de Buenos Aires y toda la Provincia de Buenos Aires. Si tu consulta es de otra provincia, te orientamos y derivamos a un colega de confianza.</p>
 </div>
 </div>
 </div>
@@ -1410,7 +1420,7 @@ Asesoramiento personalizado sin intermediarios. Trabajamos con contacto directo.
 <div class="step fade-up">
 <div class="step-dot"><span>04</span></div>
 <h4>Resolución</h4>
-<p>Acuerdo homologado o sentencia favorable. Seguimiento hasta el cobro efectivo o cumplimiento de la resolución.</p>
+<p>Acuerdo homologado o sentencia. Seguimiento posterior para lograr el cobro o el cumplimiento de la resolución.</p>
 </div>
 </div>
 </section>
@@ -1420,7 +1430,7 @@ Asesoramiento personalizado sin intermediarios. Trabajamos con contacto directo.
 <div class="faq-inner">
 <div class="faq-header fade-up">
 <p class="section-eyebrow">Preguntas frecuentes</p>
-<h2 class="section-title">Todo lo que necesita saber sobre<br><em>Sucesiones</em></h2>
+<h2 class="section-title">Todo lo que necesitás saber sobre<br><em>Sucesiones</em></h2>
 <p class="faq-intro">La muerte de un ser querido trae consigo decisiones legales urgentes. Estas son las dudas más comunes que nos plantean las familias.</p>
 </div>
 <div class="faq-list">
@@ -1520,7 +1530,7 @@ Vivo en el exterior — ¿pueden representarme igual?
 <span class="faq-icon">+</span>
 </button>
 <div class="faq-answer">
-<p>Sí. Si usted reside fuera de Argentina, puede otorgar un poder notarial desde el país donde se encuentre — autenticado por apostilla — y el estudio lo representa durante todo el proceso sin que tenga que viajar. Gestionamos sucesiones, divorcios, alimentos y otros trámites judiciales para argentinos en el exterior. Todo el seguimiento se realiza por videollamada o WhatsApp.</p>
+<p>Sí. Si residís fuera de Argentina, podés otorgar un poder notarial desde el país donde estés — autenticado por apostilla — y el estudio te representa durante todo el proceso sin que tengas que viajar. Gestionamos sucesiones, divorcios, alimentos y otros trámites judiciales para argentinos en el exterior. Todo el seguimiento se realiza por videollamada o WhatsApp.</p>
 </div>
 </div>
 
@@ -1536,8 +1546,8 @@ Vivo en el exterior — ¿pueden representarme igual?
 </div>
 
 <div class="faq-cta fade-up">
-<p>¿Tiene otra consulta sobre su caso en particular?</p>
-<a href="https://wa.me/5491134768472?text=Hola%20Dr.%20Guolo%2C%20quisiera%20consultar%20sobre%20una%20sucesi%C3%B3n." data-source="areas" class="btn-primary" target="_blank" onclick="trackWhatsAppClick(this.dataset.source || 'unknown'); gtag('event', 'conversion', {'send_to': 'AW-11232301086/8xetCOi75-EYEJ6g_esp'});">💬 Consultar por WhatsApp</a>
+<p>¿Tenés otra consulta sobre tu caso en particular?</p>
+<a href="https://wa.me/5491134768472?text=Hola%20Dr.%20Guolo%2C%20quisiera%20consultar%20sobre%20una%20sucesi%C3%B3n." data-source="areas" class="btn-primary" target="_blank" onclick="trackWhatsAppClick(this.dataset.source || 'unknown');">💬 Consultar por WhatsApp</a>
 </div>
 </div>
 </section>
@@ -1547,8 +1557,8 @@ Vivo en el exterior — ¿pueden representarme igual?
 <div class="faq-inner">
 <div class="faq-header fade-up">
 <p class="section-eyebrow">Preguntas frecuentes</p>
-<h2 class="section-title">Todo lo que necesita saber sobre<br><em>Divorcios</em></h2>
-<p class="faq-intro">Dos de las cuestiones más delicadas en el Derecho de Familia. Te explicamos paso a paso cómo funciona el proceso de divorcio, cuánto demora, y qué opciones tenés.</p>
+<h2 class="section-title">Todo lo que necesitás saber sobre<br><em>Divorcios</em></h2>
+<p class="faq-intro">El divorcio es una de las cuestiones más delicadas del Derecho de Familia. Te explicamos paso a paso cómo funciona el proceso de divorcio, cuánto demora, y qué opciones tenés.</p>
 </div>
 <div class="faq-list">
 <div class="faq-item fade-up">
@@ -1640,8 +1650,8 @@ Vivo en el exterior — ¿pueden representarme igual?
 </div>
 
 <div class="faq-cta fade-up">
-<p>¿Tiene otra consulta sobre su caso en particular?</p>
-<a href="https://wa.me/5491134768472?text=Hola%20Dr.%20Guolo%2C%20quisiera%20consultar%20sobre%20divorcios." data-source="divorcios_faq" class="btn-primary" target="_blank" onclick="trackWhatsAppClick(this.dataset.source || 'unknown'); gtag('event', 'conversion', {'send_to': 'AW-11232301086/8xetCOi75-EYEJ6g_esp'});">💬 Consultar por WhatsApp</a>
+<p>¿Tenés otra consulta sobre tu caso en particular?</p>
+<a href="https://wa.me/5491134768472?text=Hola%20Dr.%20Guolo%2C%20quisiera%20consultar%20sobre%20divorcios." data-source="divorcios_faq" class="btn-primary" target="_blank" onclick="trackWhatsAppClick(this.dataset.source || 'unknown');">💬 Consultar por WhatsApp</a>
 </div>
 </div>
 </section>
@@ -1651,7 +1661,7 @@ Vivo en el exterior — ¿pueden representarme igual?
 <div class="faq-inner">
 <div class="faq-header fade-up">
 <p class="section-eyebrow">Preguntas frecuentes</p>
-<h2 class="section-title">Todo lo que necesita saber sobre<br><em>Alimentos</em></h2>
+<h2 class="section-title">Todo lo que necesitás saber sobre<br><em>Alimentos</em></h2>
 <p class="faq-intro">La cuota alimentaria es una de las obligaciones legales más importantes en el Derecho de Familia. Te explicamos cómo se calcula, qué se puede reclamar, y qué sucede si no se paga.</p>
 </div>
 <div class="faq-list">
@@ -1754,8 +1764,8 @@ Me llegó una demanda de alimentos, ¿cuánto tiempo tengo para responder?
 </div>
 
 <div class="faq-cta fade-up">
-<p>¿Tiene otra consulta sobre su caso en particular?</p>
-<a href="https://wa.me/5491134768472?text=Hola%20Dr.%20Guolo%2C%20quisiera%20consultar%20sobre%20alimentos." data-source="alimentos_faq" class="btn-primary" target="_blank" onclick="trackWhatsAppClick(this.dataset.source || 'unknown'); gtag('event', 'conversion', {'send_to': 'AW-11232301086/8xetCOi75-EYEJ6g_esp'});">💬 Consultar por WhatsApp</a>
+<p>¿Tenés otra consulta sobre tu caso en particular?</p>
+<a href="https://wa.me/5491134768472?text=Hola%20Dr.%20Guolo%2C%20quisiera%20consultar%20sobre%20alimentos." data-source="alimentos_faq" class="btn-primary" target="_blank" onclick="trackWhatsAppClick(this.dataset.source || 'unknown');">💬 Consultar por WhatsApp</a>
 </div>
 </div>
 </section>
@@ -1773,7 +1783,7 @@ Me llegó una demanda de alimentos, ¿cuánto tiempo tengo para responder?
 <div class="exterior-card fade-up">
 <div class="exterior-icon">🏛️</div>
 <h4>Sucesiones</h4>
-<p>Fallecio un familiar en Argentina y vos estás afuera. Iniciamos la sucesión, gestionamos la declaratoria de herederos y, si hay un inmueble, podemos venderlo por tracto abreviado sin que tengas que volver.</p>
+<p>Falleció un familiar en Argentina y vos estás afuera. Iniciamos la sucesión, gestionamos la declaratoria de herederos y, si hay un inmueble, podemos venderlo por tracto abreviado sin que tengas que volver.</p>
 </div>
 <div class="exterior-card fade-up">
 <div class="exterior-icon">⚖️</div>
@@ -1828,7 +1838,7 @@ Me llegó una demanda de alimentos, ¿cuánto tiempo tengo para responder?
 
 <div class="exterior-cta fade-up">
 <p>¿Estás en el exterior y necesitás resolver algo en Argentina?</p>
-<a href="https://wa.me/5491134768472?text=Hola%20Dr.%20Guolo%2C%20vivo%20en%20el%20exterior%20y%20necesito%20resolver%20un%20tr%C3%A1mite%20en%20Argentina." data-source="areas" class="btn-primary" target="_blank" onclick="trackWhatsAppClick(this.dataset.source || 'unknown'); gtag('event', 'conversion', {'send_to': 'AW-11232301086/8xetCOi75-EYEJ6g_esp'});">💬 Escribinos por WhatsApp</a>
+<a href="https://wa.me/5491134768472?text=Hola%20Dr.%20Guolo%2C%20vivo%20en%20el%20exterior%20y%20necesito%20resolver%20un%20tr%C3%A1mite%20en%20Argentina." data-source="areas" class="btn-primary" target="_blank" onclick="trackWhatsAppClick(this.dataset.source || 'unknown');">💬 Escribinos por WhatsApp</a>
 </div>
 </div>
 </section>
@@ -1837,12 +1847,12 @@ Me llegó una demanda de alimentos, ¿cuánto tiempo tengo para responder?
 <section class="contacto" id="contacto">
 <div class="contacto-left fade-up">
 <p class="section-eyebrow">Contacto</p>
-<h2 class="section-title" style="color:var(--cream)">Hablemos de<br><em>su caso</em></h2>
+<h2 class="section-title" style="color:var(--cream)">Hablemos de<br><em>tu caso</em></h2>
 <p class="contacto-desc">
-Cuénteme su situación y le digo qué opciones tiene.
+Contame tu situación y te digo qué opciones tenés.
 </p>
 <div class="contacto-info">
-<a href="https://wa.me/5491134768472?text=Hola%20Dr.%20Guolo%2C%20quisiera%20consultar%20sobre%20mi%20caso." data-source="exterior" data-source="contact_form" class="contact-item" target="_blank" onclick="trackWhatsAppClick(this.dataset.source || 'unknown'); gtag('event', 'conversion', {'send_to': 'AW-11232301086/8xetCOi75-EYEJ6g_esp'});">
+<a href="https://wa.me/5491134768472?text=Hola%20Dr.%20Guolo%2C%20quisiera%20consultar%20sobre%20mi%20caso." data-source="exterior" class="contact-item" target="_blank" onclick="trackWhatsAppClick(this.dataset.source || 'unknown');">
 <span class="contact-icon">💬</span>
 <div class="contact-text">
 <span class="contact-label">WhatsApp</span>
@@ -1871,7 +1881,7 @@ Cuénteme su situación y le digo qué opciones tiene.
 <div class="form-row">
 <div class="form-group">
 <label for="nombre">Nombre</label>
-<input type="text" id="nombre" name="nombre" placeholder="Su nombre completo" required>
+<input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
 </div>
 <div class="form-group">
 <label for="telefono">Teléfono</label>
@@ -1880,12 +1890,12 @@ Cuénteme su situación y le digo qué opciones tiene.
 </div>
 <div class="form-group">
 <label for="email">Email</label>
-<input type="email" id="email" name="email" placeholder="su@email.com" required>
+<input type="email" id="email" name="email" placeholder="tu@email.com" required>
 </div>
 <div class="form-group">
 <label for="area">Área de consulta</label>
 <select id="area" name="area" required>
-<option value="" disabled selected>Seleccione un área</option>
+<option value="" disabled selected>Seleccioná un área</option>
 <option>Derecho de Familia (alimentos, divorcio, sucesiones)</option>
 <option>Derecho Laboral (despido, accidente, ART)</option>
 <option>Derecho Civil (accidente de tránsito, desalojo, contrato)</option>
@@ -1893,11 +1903,11 @@ Cuénteme su situación y le digo qué opciones tiene.
 </select>
 </div>
 <div class="form-group">
-<label for="mensaje">Describa brevemente su situación</label>
-<textarea id="mensaje" name="mensaje" placeholder="Cuénteme qué pasó, con el detalle que considere necesario..."></textarea>
+<label for="mensaje">Describí brevemente tu situación</label>
+<textarea id="mensaje" name="mensaje" placeholder="Contame qué pasó, con el detalle que consideres necesario..."></textarea>
 </div>
 <button type="submit" class="form-submit">Enviar consulta</button>
-<p class="form-note">Sus datos son confidenciales y no serán compartidos con terceros.</p>
+<p class="form-note">Tus datos son confidenciales y no serán compartidos con terceros.</p>
 </form>
 </div>
 </section>
@@ -1906,11 +1916,11 @@ Cuénteme su situación y le digo qué opciones tiene.
 <footer>
 <div class="footer-logo">Dr. Pablo Guolo</div>
 <div class="footer-matricula">T° 139 F° 215 CPACF · T° 55 F° 268 CASI</div>
-<div class="footer-copy">© 2025 · CABA, Argentina</div>
+<div class="footer-copy">© 2026 · CABA, Argentina</div>
 </footer>
 
 <!-- WHATSAPP FLOTANTE -->
-<a href="https://wa.me/5491134768472?text=Hola%20Dr.%20Guolo%2C%20quisiera%20consultar%20sobre%20mi%20caso." data-source="floating_button" class="wa-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp" title="Contactar por WhatsApp" onclick="trackWhatsAppClick(this.dataset.source || 'unknown'); gtag('event', 'conversion', {'send_to': 'AW-11232301086/8xetCOi75-EYEJ6g_esp'});">
+<a href="https://wa.me/5491134768472?text=Hola%20Dr.%20Guolo%2C%20quisiera%20consultar%20sobre%20mi%20caso." data-source="floating_button" class="wa-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp" title="Contactar por WhatsApp" onclick="trackWhatsAppClick(this.dataset.source || 'unknown');">
 💬
 </a>
 
@@ -1947,6 +1957,16 @@ observer.unobserve(entry.target);
 }, { threshold: 0.1 });
 
 document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+// Menu en pantallas angostas
+const navToggle = document.querySelector('.nav-toggle');
+const navLinks = document.querySelector('.nav-links');
+function setMenu(open) {
+  navLinks.classList.toggle('open', open);
+  navToggle.setAttribute('aria-expanded', open);
+}
+navToggle.addEventListener('click', () => setMenu(!navLinks.classList.contains('open')));
+navLinks.addEventListener('click', e => { if (e.target.tagName === 'A') setMenu(false); });
 
 // Form submit
 function handleSubmit(e) {
